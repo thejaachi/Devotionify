@@ -1,0 +1,6 @@
+{
+  "name": "Morning Devotion",
+  "description": "A serene application featuring slow instrumental worship songs, guided audio scriptures, AI daily prayers, and a personal devotion journal to help users start their mornings with focus and peace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
